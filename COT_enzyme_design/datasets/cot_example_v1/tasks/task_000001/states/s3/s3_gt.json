@@ -1,0 +1,33 @@
+{
+  "object_id": "s3_gt",
+  "slot": "S3",
+  "task_id": "task_000001",
+  "version": "v1",
+  "parent_ids": [
+    "s2_gt"
+  ],
+  "pdb_path": "s3_gt.pdb",
+  "token_path": null,
+  "embedding_path": null,
+  "sequence": null,
+  "residue_summary": {
+    "chain_ids": [
+      "A"
+    ],
+    "num_protein_residues": 21,
+    "num_ligands": 2,
+    "num_metals": 2
+  },
+  "labels": {
+    "is_gold": true,
+    "is_negative": false
+  },
+  "scores": {},
+  "failure_tags": [],
+  "metadata": {},
+  "slot_specific": {
+    "first_shell_residues": [],
+    "second_shell_residues": [],
+    "gate_residues": []
+  }
+}

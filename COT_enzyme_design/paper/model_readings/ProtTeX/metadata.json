@@ -1,0 +1,7 @@
+{
+  "paper_name": "ProtTeX",
+  "pdf_path": "/home/ubuntu/cqr_files/protein_design/COT_enzyme_design/paper/ProtTeX.pdf",
+  "page_count": 40,
+  "chunk_count": 7,
+  "model": "openai/gpt-5.4"
+}

@@ -1,0 +1,7 @@
+{
+  "paper_name": "AnewOmni",
+  "pdf_path": "/home/ubuntu/cqr_files/protein_design/COT_enzyme_design/paper/AnewOmni.pdf",
+  "page_count": 31,
+  "chunk_count": 11,
+  "model": "openai/gpt-5.4"
+}

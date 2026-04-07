@@ -1,0 +1,21 @@
+{
+  "input_json": "/home/ubuntu/cqr_files/protein_design/COT_enzyme_design/Prot2Chat/prot2chat/QA_data/test.json",
+  "group_by": "primary_accession",
+  "seed": 42,
+  "val_ratio": 0.1,
+  "total_groups": 5383,
+  "val_groups": 538,
+  "train_groups": 4845,
+  "train": {
+    "items": 4845,
+    "conversation_pairs": 5736,
+    "unique_pdb": 4845,
+    "unique_primary_accession": 4845
+  },
+  "val": {
+    "items": 538,
+    "conversation_pairs": 622,
+    "unique_pdb": 538,
+    "unique_primary_accession": 538
+  }
+}

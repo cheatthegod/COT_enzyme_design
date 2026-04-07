@@ -1,0 +1,7 @@
+{
+  "paper_name": "ChatNT",
+  "pdf_path": "/home/ubuntu/cqr_files/protein_design/COT_enzyme_design/paper/ChatNT.pdf",
+  "page_count": 14,
+  "chunk_count": 10,
+  "model": "openai/gpt-5.4"
+}

@@ -1,0 +1,17 @@
+{
+  "task_id": "task_000001",
+  "objects": {
+    "s2_gt": {
+      "V_geo": 0.92
+    },
+    "s3_gt": {
+      "V_pocket": 0.88
+    },
+    "qseq_gt": {
+      "V_seq": 0.84
+    },
+    "s5_gt": {
+      "V_complex": 0.9
+    }
+  }
+}

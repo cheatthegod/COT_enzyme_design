@@ -1,0 +1,32 @@
+{
+  "object_id": "s4_gt",
+  "slot": "S4",
+  "task_id": "task_000001",
+  "version": "v1",
+  "parent_ids": [
+    "s3_gt"
+  ],
+  "pdb_path": "s4_gt.pdb",
+  "token_path": null,
+  "embedding_path": null,
+  "sequence": null,
+  "residue_summary": {
+    "chain_ids": [
+      "A"
+    ],
+    "num_protein_residues": 258,
+    "num_ligands": 3,
+    "num_metals": 0
+  },
+  "labels": {
+    "is_gold": true,
+    "is_negative": false
+  },
+  "scores": {},
+  "failure_tags": [],
+  "metadata": {},
+  "slot_specific": {
+    "backbone_only": true,
+    "length": 258
+  }
+}

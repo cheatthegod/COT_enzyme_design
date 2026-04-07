@@ -1,0 +1,42 @@
+{
+  "object_id": "s2_b0_c0",
+  "slot": "S2",
+  "task_id": "task_000001",
+  "version": "v1",
+  "branch_id": "b0",
+  "candidate_id": "c0",
+  "status": "proposed",
+  "parent_ids": [],
+  "pdb_path": "s2_b0_c0.pdb",
+  "token_path": null,
+  "embedding_path": null,
+  "sequence": null,
+  "residue_summary": {
+    "chain_ids": [
+      "A"
+    ],
+    "num_protein_residues": 8,
+    "num_ligands": 2,
+    "num_metals": 2
+  },
+  "labels": {
+    "is_gold": true,
+    "is_negative": false,
+    "is_preferred": true,
+    "candidate_role": "preferred"
+  },
+  "scores": {},
+  "failure_tags": [],
+  "metadata": {},
+  "slot_specific": {
+    "metal_centers": [
+      "FE",
+      "FE"
+    ],
+    "het_resnames": [
+      "FE",
+      "INS",
+      "OH"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "task_id": "task_000001",
+  "version": "v1",
+  "global_constraints": {
+    "metal_center": {
+      "count": 2,
+      "type": [
+        "FE",
+        "FE"
+      ]
+    },
+    "must_roles": [
+      "metal_ligand",
+      "acid_base",
+      "substrate_anchor"
+    ]
+  },
+  "slot_targets": {
+    "E": {
+      "family_candidates": [
+        "diiron_oxygenase_like",
+        "metalloenzyme_like"
+      ],
+      "require_metal_compatible_roles": true
+    },
+    "S2": {
+      "target_residue_count_range": [
+        3,
+        8
+      ]
+    },
+    "S3": {
+      "allow_second_shell": true,
+      "require_access_channel": true
+    },
+    "S4": {
+      "length_range": [
+        238,
+        278
+      ]
+    }
+  },
+  "uncertainty": [
+    "exact_second_shell_unknown"
+  ]
+}

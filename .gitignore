@@ -1,0 +1,72 @@
+# Protein structure data files
+*.pdb
+*.cif
+
+# PyTorch model weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Numpy/data arrays
+*.npy
+*.npz
+
+# Compiled/archive files
+*.tar
+*.tar.gz
+*.zip
+
+# Logs
+*.log
+
+# PDF and papers
+*.pdf
+
+# Large data/index files
+*.jsonl
+tokenizer.json
+
+# Downloads and caches
+.downloads/
+unsloth_compiled_cache/
+.hf_cache_fast/
+.hf_snapshots/
+.dataset_cache_fast/
+.cache/
+
+# CSV data files
+*.csv
+
+# Binary files
+*.bin
+*.gz
+*.arrow
+*.pkl
+
+# Lock files
+*.lock
+
+# Model run outputs (checkpoints, traces, configs)
+runs/
+tokenizer_config.json
+checkpoints/
+train_outputs/
+
+# Large model and training artifacts inside COT_enzyme_design
+COT_enzyme_design/**/runs/
+COT_enzyme_design/**/checkpoints/
+COT_enzyme_design/**/train_outputs/
+COT_enzyme_design/**/.downloads/
+COT_enzyme_design/**/.hf_cache_fast/
+COT_enzyme_design/**/.hf_snapshots/
+COT_enzyme_design/**/.dataset_cache_fast/
+COT_enzyme_design/**/unsloth_compiled_cache/
+
+# Common local build or notebook artifacts
+.ipynb_checkpoints/

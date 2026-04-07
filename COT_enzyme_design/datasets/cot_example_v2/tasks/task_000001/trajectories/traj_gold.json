@@ -1,0 +1,146 @@
+{
+  "trajectory_id": "traj_gold",
+  "task_id": "task_000001",
+  "trajectory_type": "gold",
+  "version": "v1",
+  "start_state": {
+    "goal_ref": "text/requirement.json"
+  },
+  "steps": [
+    {
+      "step_idx": 1,
+      "thought_text": "Parse task requirements.",
+      "action": {
+        "name": "plan_constraints"
+      }
+    },
+    {
+      "step_idx": 2,
+      "thought_text": "Propose S2 motif candidates.",
+      "action": {
+        "name": "propose_structure",
+        "target_slot": "S2",
+        "num_samples": 2
+      },
+      "supervision": {
+        "preferred_object_id": "s2_b0_c0"
+      }
+    },
+    {
+      "step_idx": 3,
+      "thought_text": "Select the preferred S2 candidate.",
+      "action": {
+        "name": "select_candidate",
+        "target_slot": "S2",
+        "object_id": "s2_b0_c0"
+      }
+    },
+    {
+      "step_idx": 4,
+      "thought_text": "Verify S2 motif.",
+      "action": {
+        "name": "verify_structure",
+        "target_slot": "S2"
+      }
+    },
+    {
+      "step_idx": 5,
+      "thought_text": "Propose S3 pocket candidates.",
+      "action": {
+        "name": "propose_structure",
+        "target_slot": "S3",
+        "num_samples": 2
+      },
+      "supervision": {
+        "preferred_object_id": "s3_b0_c0"
+      }
+    },
+    {
+      "step_idx": 6,
+      "thought_text": "Select the preferred S3 candidate.",
+      "action": {
+        "name": "select_candidate",
+        "target_slot": "S3",
+        "object_id": "s3_b0_c0"
+      }
+    },
+    {
+      "step_idx": 7,
+      "thought_text": "Verify S3 pocket.",
+      "action": {
+        "name": "verify_structure",
+        "target_slot": "S3"
+      }
+    },
+    {
+      "step_idx": 8,
+      "thought_text": "Propose S4 scaffold.",
+      "action": {
+        "name": "propose_structure",
+        "target_slot": "S4"
+      }
+    },
+    {
+      "step_idx": 9,
+      "thought_text": "Select S4 scaffold.",
+      "action": {
+        "name": "select_candidate",
+        "target_slot": "S4",
+        "object_id": "s4_gt"
+      }
+    },
+    {
+      "step_idx": 10,
+      "thought_text": "Design sequence.",
+      "action": {
+        "name": "design_sequence"
+      }
+    },
+    {
+      "step_idx": 11,
+      "thought_text": "Run refold check.",
+      "action": {
+        "name": "refold_check"
+      }
+    },
+    {
+      "step_idx": 12,
+      "thought_text": "Propose S5 complex.",
+      "action": {
+        "name": "propose_structure",
+        "target_slot": "S5"
+      }
+    },
+    {
+      "step_idx": 13,
+      "thought_text": "Select S5 complex.",
+      "action": {
+        "name": "select_candidate",
+        "target_slot": "S5",
+        "object_id": "s5_gt"
+      }
+    },
+    {
+      "step_idx": 14,
+      "thought_text": "Verify S5 complex.",
+      "action": {
+        "name": "verify_structure",
+        "target_slot": "S5"
+      }
+    },
+    {
+      "step_idx": 15,
+      "thought_text": "Finalize.",
+      "action": {
+        "name": "finalize"
+      }
+    }
+  ],
+  "final_output_refs": [
+    "states/s5/s5_gt.json"
+  ],
+  "outcome": {
+    "success": true,
+    "overall_score": 0.9
+  }
+}

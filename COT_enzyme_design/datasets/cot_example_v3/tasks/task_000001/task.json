@@ -1,0 +1,68 @@
+{
+  "task_id": "task_000001",
+  "version": "v1",
+  "split": "train",
+  "source_type": "cot_example",
+  "enzyme_family": "unknown",
+  "fold_class": "unknown",
+  "reaction_class": "unknown",
+  "substrate_name": "INS",
+  "metal_type": [
+    "FE",
+    "FE"
+  ],
+  "text_source_tier": "gold",
+  "paths": {
+    "requirement_json": "text/requirement.json",
+    "cot_gold_md": "text/cot_gold.md",
+    "cot_exec_gold_json": "text/cot_exec_gold.json",
+    "e": "states/e/e_b0_c0.json",
+    "s2": "states/s2/s2_b0_c0.json",
+    "s3": "states/s3/s3_b0_c0.json",
+    "s4": "states/s4/s4_gt.json",
+    "q_seq": "states/q_seq/q_seq_gt.json",
+    "s5": "states/s5/s5_gt.json"
+  },
+  "state_sets": {
+    "e": [
+      "states/e/e_b0_c0.json",
+      "states/e/e_b1_c0.json"
+    ],
+    "s2": [
+      "states/s2/s2_b0_c0.json",
+      "states/s2/s2_b1_c0.json"
+    ],
+    "s3": [
+      "states/s3/s3_b0_c0.json",
+      "states/s3/s3_b1_c0.json"
+    ],
+    "s4": [
+      "states/s4/s4_gt.json"
+    ],
+    "q_seq": [
+      "states/q_seq/q_seq_gt.json"
+    ],
+    "s5": [
+      "states/s5/s5_gt.json"
+    ]
+  },
+  "preferred_state_ids": {
+    "e": "e_b0_c0",
+    "s2": "s2_b0_c0",
+    "s3": "s3_b0_c0",
+    "s4": "s4_gt",
+    "q_seq": "qseq_gt",
+    "s5": "s5_gt"
+  },
+  "trajectory_files": [
+    "trajectories/traj_gold.json"
+  ],
+  "verifier_files": [
+    "verifier/verifier_gold.json",
+    "verifier/negatives.json"
+  ],
+  "metadata": {
+    "builder": "scripts/build_dataset.py",
+    "source_dir": "/home/ubuntu/cqr_files/protein_design/COT_enzyme_design/cot_example"
+  }
+}

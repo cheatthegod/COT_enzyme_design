@@ -1,0 +1,37 @@
+{
+  "object_id": "qseq_gt",
+  "slot": "Q_seq",
+  "task_id": "task_000001",
+  "version": "v1",
+  "branch_id": "b0",
+  "candidate_id": "c0",
+  "status": "proposed",
+  "parent_ids": [
+    "s4_gt",
+    "e_b0_c0"
+  ],
+  "pdb_path": null,
+  "token_path": null,
+  "embedding_path": null,
+  "sequence": "FRNYTSGPLLDRVFTTYKLMHTHQTVDFVSRKRIQYGSFSYKKMTIMEAVGMLDDLVDESDPDVDFPNSFHAFQTAEGIRKAHPDKDWFHLVGLLHDLGKIMALWGEPQWAVVGDTFPVGCRPQASVVFCDSTFQDNPDLQDPRYSTELGMYQPHCGLENVLMSWGHDEYLYQMMKFNKFSLPSEAFYMIRFHSFYPWHTGGDYRQLCSQQDLDMLPWVQEFNKFDLYTKCPDLPDVESLRPYYQGLIDKYCPGTLSW",
+  "residue_summary": {
+    "sequence_length": 258
+  },
+  "labels": {
+    "is_gold": true,
+    "is_negative": false,
+    "is_preferred": true,
+    "candidate_role": "preferred"
+  },
+  "scores": {},
+  "failure_tags": [],
+  "metadata": {},
+  "slot_specific": {
+    "refold_result": {
+      "predicted_pdb_path": "../s5/s5_gt.pdb",
+      "motif_retention_score": 0.84,
+      "pocket_retention_score": 0.8,
+      "passed": true
+    }
+  }
+}

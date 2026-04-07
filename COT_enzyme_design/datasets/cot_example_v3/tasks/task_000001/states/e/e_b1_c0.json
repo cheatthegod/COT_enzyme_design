@@ -1,0 +1,58 @@
+{
+  "object_id": "e_b1_c0",
+  "slot": "E",
+  "task_id": "task_000001",
+  "version": "v1",
+  "branch_id": "b1",
+  "candidate_id": "c0",
+  "status": "proposed",
+  "parent_ids": [],
+  "pdb_path": null,
+  "token_path": null,
+  "embedding_path": null,
+  "sequence": null,
+  "residue_summary": {
+    "num_family_candidates": 1,
+    "num_role_priors": 3
+  },
+  "labels": {
+    "is_gold": false,
+    "is_negative": false,
+    "is_preferred": false,
+    "candidate_role": "alternative_placeholder"
+  },
+  "scores": {},
+  "failure_tags": [],
+  "metadata": {},
+  "slot_specific": {
+    "family_candidates": [
+      "generic_metalloenzyme_like"
+    ],
+    "fold_candidates": [
+      "mixed_alpha_beta"
+    ],
+    "metal_compatibility": [
+      "FE",
+      "FE"
+    ],
+    "cofactor_compatibility": [],
+    "residue_role_priors": {
+      "metal_ligand": [
+        "H",
+        "C"
+      ],
+      "acid_base": [
+        "K",
+        "Y"
+      ],
+      "substrate_anchor": [
+        "S",
+        "T",
+        "N"
+      ]
+    },
+    "uncertainty": [
+      "family_prior_ambiguous"
+    ]
+  }
+}

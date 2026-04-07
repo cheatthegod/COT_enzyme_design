@@ -1,0 +1,34 @@
+{
+  "object_id": "s5_gt",
+  "slot": "S5",
+  "task_id": "task_000001",
+  "version": "v1",
+  "parent_ids": [
+    "qseq_gt"
+  ],
+  "pdb_path": "s5_gt.pdb",
+  "token_path": null,
+  "embedding_path": null,
+  "sequence": "FRNYTSGPLLDRVFTTYKLMHTHQTVDFVSRKRIQYGSFSYKKMTIMEAVGMLDDLVDESDPDVDFPNSFHAFQTAEGIRKAHPDKDWFHLVGLLHDLGKIMALWGEPQWAVVGDTFPVGCRPQASVVFCDSTFQDNPDLQDPRYSTELGMYQPHCGLENVLMSWGHDEYLYQMMKFNKFSLPSEAFYMIRFHSFYPWHTGGDYRQLCSQQDLDMLPWVQEFNKFDLYTKCPDLPDVESLRPYYQGLIDKYCPGTLSW",
+  "residue_summary": {
+    "chain_ids": [
+      "A"
+    ],
+    "num_protein_residues": 258,
+    "num_ligands": 4,
+    "num_metals": 2
+  },
+  "labels": {
+    "is_gold": true,
+    "is_negative": false
+  },
+  "scores": {},
+  "failure_tags": [],
+  "metadata": {},
+  "slot_specific": {
+    "all_atom": true,
+    "has_sidechains": true,
+    "has_ligand": true,
+    "has_metal": true
+  }
+}
